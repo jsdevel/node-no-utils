@@ -1,4 +1,4 @@
-# no-utils [![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url] [![Build Status][travis-image]][travis-url] [![Coveralls Status][coveralls-image]][coveralls-url]
+# no-utils [![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url] [![Build Status][travis-image]][travis-url]
 > Utilities for no modules.
 
 ## .transform(input, testFn)
@@ -37,6 +37,3 @@ THE SOFTWARE.
 
 [travis-url]: https://travis-ci.org/jsdevel/node-no-utils
 [travis-image]: http://img.shields.io/travis/jsdevel/node-no-utils.svg
-
-[coveralls-url]: https://coveralls.io/r/jsdevel/node-no-utils
-[coveralls-image]: http://img.shields.io/coveralls/jsdevel/node-no-utils/master.svg

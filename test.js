@@ -1,9 +1,8 @@
 'use strict';
 
 var noUtils = require('./');
-var chai = require('chai');
-var expect = chai.expect;
-chai.should();
+var assert = require('node:assert/strict');
+var { describe, it } = require('node:test');
 
 describe('no-utils', function() {
   describe('.transform', function() {
@@ -11,22 +10,22 @@ describe('no-utils', function() {
       var input = [1,2,3,4,5];
 
       var result = noUtils.transform(input, function(input) {return input === 5;});
-      result.length.should.equal(4);
-      result.should.not.equal(input);
-      result[3].should.equal(4);
+      assert.equal(result.length, 4);
+      assert.notEqual(result, input);
+      assert.equal(result[3], 4);
     });
 
     it('should remove matching object values', function() {
       var input = {foo: 5, boo: 6};
 
       var result = noUtils.transform(input, function(input) {return input === 5;});
-      expect(result.foo).to.be.undefined;
-      result.boo.should.equal(6);
-      result.should.not.equal(input);
+      assert.equal(result.foo, undefined);
+      assert.equal(result.boo, 6);
+      assert.notEqual(result, input);
     });
 
     it('should return null for all other matches', function() {
-      expect(noUtils.transform(5, function(input) {return input === 5;})).to.be.null;
+      assert.equal(noUtils.transform(5, function(input) {return input === 5;}), null);
     });
   });
 });

@@ -5,13 +5,14 @@
   "description": "Utilities for no modules.",
   "author": "Joseph Spencer",
   "scripts": {
-    "pretest": "jshint index.js test.js",
-    "cover": "istanbul cover _mocha -- ./test.js && cat ./coverage/lcov.info | coveralls -v && rm -rf coverage",
-    "test": "mocha -w ./test.js"
+    "pretest": "node --check index.js && node --check test.js",
+    "test": "node --test test.js",
+    "cover": "node --test --experimental-test-coverage test.js",
+    "publish": "[ \"$npm_command\" = \"publish\" ] || npm publish --ignore-scripts"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/jsdevel/node-no-utils.git"
+    "url": "git+https://github.com/jsdevel/node-no-utils.git"
   },
   "keywords": [
     "no",
@@ -22,12 +23,8 @@
   "bugs": {
     "url": "https://github.com/jsdevel/node-no-utils/issues"
   },
-  "devDependencies": {
-    "chai": "^3.3.0",
-    "coveralls": "^2.11.4",
-    "istanbul": "^0.3.20",
-    "jshint": "^2.8.0",
-    "mocha": "^2.3.3"
-  },
-  "dependencies": {}
+  "dependencies": {},
+  "files": [
+    "index.js"
+  ]
 }
