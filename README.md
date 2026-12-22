@@ -1,4 +1,4 @@
-# no-utils [![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url] [![Build Status][travis-image]][travis-url]
+# no-utils [![NPM version][npm-image]][npm-url] [![Downloads][downloads-image]][npm-url]
 > Utilities for no modules.
 
 ## .transform(input, testFn)
@@ -6,7 +6,7 @@
 * Returns objects and arrays without values that trip the testFn.
 * Returns null for all other values when testFn returns `true`.
 
-##LICENSE
+## LICENSE
 ``````
 The MIT License (MIT)
 
@@ -34,6 +34,3 @@ THE SOFTWARE.
 [downloads-image]: http://img.shields.io/npm/dm/no-utils.svg
 [npm-url]: https://npmjs.org/package/no-utils
 [npm-image]: http://img.shields.io/npm/v/no-utils.svg
-
-[travis-url]: https://travis-ci.org/jsdevel/node-no-utils
-[travis-image]: http://img.shields.io/travis/jsdevel/node-no-utils.svg
